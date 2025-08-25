@@ -1,0 +1,73 @@
+.env
+
+# Documentation and explanation files
+explained.md
+IMPROVEMENTS.md
+FutureFuzzingReq.md
+doc.md
+tooldesignsection.md
+
+# Demo and test files
+demo.py
+final_calculator_demo.py
+fuzzer_demo.py
+simple_calculator_demo.py
+test_calculator_demo.py
+test_executor_demo.py
+test_pipeline_simple.py
+test_syntax_fix.py
+working_demo.py
+
+# Improvement and version files
+improvedVersion.md
+IMPROVEMENTS.md
+
+# Run instructions and samples
+RunThisway.md
+samplePrompts.md
+sampleresult.md
+
+# Generated files and directories
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Test results and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
